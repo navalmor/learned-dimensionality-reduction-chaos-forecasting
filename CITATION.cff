@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper it accompanies."
+type: software
+title: "The effectiveness of learned dimensionality reduction in forecasting spatiotemporal chaos depends on model architecture — code and data"
+abstract: >-
+  Companion code, frozen results and figure-regeneration scripts for a
+  comparative study of reservoir computing, next-generation reservoir
+  computing, physics-enhanced reservoir computing and physics-informed neural
+  networks forecasting the Kuramoto-Sivashinsky equation, each on the full
+  64-dimensional field and in an 8-dimensional AE-SINDy latent space.
+authors:
+  - family-names: Mor
+    given-names: "Naval S."
+    affiliation: "Department of Data Science, Friedrich-Alexander-Universität Erlangen-Nürnberg, Erlangen, Germany"
+  - family-names: Dua
+    given-names: "Kasvi"
+    affiliation: "Department of Data Science, Friedrich-Alexander-Universität Erlangen-Nürnberg, Erlangen, Germany"
+  - family-names: Yamakou
+    given-names: "Marius E."
+    orcid: "https://orcid.org/0000-0002-2809-1739"
+    affiliation: "Department of Mathematics, Friedrich-Alexander-Universität Erlangen-Nürnberg, Erlangen, Germany"
+repository-code: "https://github.com/navalmor/learned-dimensionality-reduction-chaos-forecasting"
+keywords:
+  - Kuramoto-Sivashinsky equation
+  - spatiotemporal chaos
+  - reservoir computing
+  - physics-informed neural networks
+  - dimensionality reduction
+  - time-series forecasting
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+# Once the article has a DOI, add a `preferred-citation:` block here so that
+# citation tools point at the paper rather than at this repository.

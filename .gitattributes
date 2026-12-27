@@ -1,0 +1,31 @@
+# This repository does not use Git LFS.
+#
+# The whole repository is ~226 MB and its largest single file is ~15 MB, well
+# inside what plain git handles. LFS was used while this was a thesis package;
+# it is deliberately not used here, because a public repository served through
+# LFS consumes a bandwidth quota on every clone, which would throttle exactly
+# the access this repository exists to provide.
+
+# Never translate line endings, for ANY file.
+#
+# This repository's contract is that every artefact matches the SHA-256
+# recorded for it in final_thesis_package_v001/manifests/. Several manifests
+# and result tables were written with CRLF line endings, so the usual
+# "* text=auto" normalisation would silently rewrite them on checkout: a fresh
+# clone would then hold different bytes from the ones that were hashed, and the
+# package would fail its own validation for 47 files, the manifests included.
+# Reproducibility outranks line-ending tidiness here, so git must leave the
+# bytes exactly as committed.
+* -text
+
+# Declared binary as well, so git never attempts to diff or merge them.
+*.npy binary
+*.npz binary
+*.pt  binary
+*.pth binary
+*.pkl binary
+*.joblib binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
