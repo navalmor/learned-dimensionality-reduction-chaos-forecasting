@@ -335,6 +335,6 @@ for _a, _n in zip(_srt_v, "bcd"):
     print("   panel %s : markers %s" % (_n, [round(x, 3) for x in sorted(_marker_xs(_a))]))
 
 OUT.mkdir(parents=True, exist_ok=True)
-dest = OUT/f"figure_{CASE}_forecast.pdf"
+dest = OUT/os.environ.get("FIG_OUT", f"figure_{CASE}_forecast.pdf")
 parent.savefig(dest, dpi=300, bbox_inches="tight", pad_inches=0.04)
 print("wrote", dest)

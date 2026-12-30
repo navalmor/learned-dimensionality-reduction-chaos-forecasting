@@ -4,7 +4,7 @@
 Reads (paths relative to the repository root):
   final_thesis_package_v001/results/00_simulation/u_series.npy
 
-Writes:  paper_figures/output/figure1_trajectory_compact.pdf
+Writes:  paper_figures/output/figure_01_kse_spatiotemporal_lyapunov.pdf
 
 No model is loaded, trained or evaluated: the figure is drawn from the frozen
 outputs listed above.
@@ -18,5 +18,5 @@ from _run import run
 run(
     driver='section23.py',
     args=['1'],
-    env=None,
+    env={'FIG_OUT': 'figure_01_kse_spatiotemporal_lyapunov.pdf'},
 )

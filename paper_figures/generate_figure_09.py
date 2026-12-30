@@ -8,7 +8,7 @@ Reads (paths relative to the repository root):
   forecasting/data/optimizer_search/ngrc_full64/gbrt/optimizer_results.csv
   forecasting/data/optimizer_search/ngrc_full64/gp/optimizer_results.csv
 
-Writes:  paper_figures/output/figure_ngrc64_search.pdf
+Writes:  paper_figures/output/figure_09_ngrc64_hyperparameter_search.pdf
 
 No model is loaded, trained or evaluated: the figure is drawn from the frozen
 outputs listed above.
@@ -28,5 +28,5 @@ from _run import run
 run(
     driver='search_composite.py',
     args=['ngrc64', 'none', 'forecasting/data/optimizer_search/ngrc_full64', 'optimizer_search_ngrc.json', '6.125', '3.17741'],
-    env={'H_RATIO': '1.35', 'TYPE_MODE': 'up'},
+    env={'H_RATIO': '1.35', 'TYPE_MODE': 'up', 'FIG_OUT': 'figure_09_ngrc64_hyperparameter_search.pdf'},
 )

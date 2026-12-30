@@ -11,7 +11,7 @@ Reads (paths relative to the repository root):
   final_thesis_package_v001/results/02_forecasting/provenance/seed_robust/all_models_selected_candidates.csv
   final_thesis_package_v001/results/02_forecasting/provenance/seed_robust/old_vs_seedrobust_validation_comparison.csv
 
-Writes:  paper_figures/output/figure_pinn8_search.pdf
+Writes:  paper_figures/output/figure_19_pinn8_hyperparameter_search.pdf
 
 No model is loaded, trained or evaluated: the figure is drawn from the frozen
 outputs listed above.
@@ -31,5 +31,5 @@ from _run import run
 run(
     driver='search_composite.py',
     args=['pinn8', 'pinn_latent8', 'forecasting/data/optimizer_search/pinn_latent8', 'optimizer_search_pinn.json', '6.125', '3.36412'],
-    env={'H_RATIO': '1.35', 'TYPE_MODE': 'up'},
+    env={'H_RATIO': '1.35', 'TYPE_MODE': 'up', 'FIG_OUT': 'figure_19_pinn8_hyperparameter_search.pdf'},
 )

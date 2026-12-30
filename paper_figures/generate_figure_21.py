@@ -11,7 +11,7 @@ Reads (paths relative to the repository root):
   final_thesis_package_v001/results/02_forecasting/pinn/selected/pinn_full64_selected_v003_physics_active/test/metrics_physical.json
   final_thesis_package_v001/results/02_forecasting/pinn/selected/pinn_latent8_selected_v002_seedrobust/test/metrics_physical.json
 
-Writes:  paper_figures/output/figure_heldout_horizons.pdf
+Writes:  paper_figures/output/figure_21_heldout_prediction_horizons.pdf
 
 No model is loaded, trained or evaluated: the figure is drawn from the frozen
 outputs listed above.
@@ -31,5 +31,5 @@ from _run import run
 run(
     driver='heldout_horizons.py',
     args=['6.125', '2.71431'],
-    env=None,
+    env={'FIG_OUT': 'figure_21_heldout_prediction_horizons.pdf'},
 )

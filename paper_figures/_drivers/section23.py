@@ -129,7 +129,8 @@ if WHICH in (0, 1):
         lyapunov_time_label=XLAB, formats=(),
     )
     plt.subplots, plt.close = _subplots, _real_close
-    _tidy_and_save(_grab.pop("fig"), OUT / "figure1_trajectory_compact.pdf")
+    _tidy_and_save(_grab.pop("fig"),
+                   OUT / os.environ.get("FIG_OUT", "figure1_trajectory_compact.pdf"))
 
 if WHICH in (0, 2):
     # ---- Figure 2: latent-8 reconstruction, physical variables ----------------------
@@ -149,7 +150,8 @@ if WHICH in (0, 2):
         save_path=None, show=False, x_label=XLAB,
     )
     plt.subplots, plt.close = _subplots, _real_close
-    _tidy_and_save(_grab.pop("fig"), OUT / "figure2_reconstruction_physical.pdf")
+    _tidy_and_save(_grab.pop("fig"),
+                   OUT / os.environ.get("FIG_OUT", "figure2_reconstruction_physical.pdf"))
 
     print(f"\nglobal stats (unused, normalisation NOT applied): mu={stats['mean']:.6g} sigma={stats['std']:.6g}")
     print("field limit %.3f   error limit %.3f  (physical)"

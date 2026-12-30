@@ -545,6 +545,6 @@ for _k, (_lab_cd, _anch, _on_cb) in zip(("c", "d"), _corner):
             _anch.transAxes.inverted().transform((_cur[0] + _dx, _cur[1] + _dy)))
 
 OUT.mkdir(parents=True, exist_ok=True)
-dest = OUT/f"figure_{CASE}_search.pdf"
+dest = OUT/os.environ.get("FIG_OUT", f"figure_{CASE}_search.pdf")
 parent.savefig(dest, dpi=300, bbox_inches="tight", pad_inches=0.04)
 print("wrote", dest)

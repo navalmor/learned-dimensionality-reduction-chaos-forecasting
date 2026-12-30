@@ -75,6 +75,6 @@ ax.legend(handles=[Line2D([], [], marker="o", ls="none", color="0.35", ms=5.0, l
           loc="lower left", ncol=2, frameon=True, framealpha=0.85,
           borderpad=0.3, handletextpad=0.4, columnspacing=0.9, borderaxespad=0.4)
 OUT.mkdir(parents=True, exist_ok=True)
-dest = OUT / "figure_heldout_horizons.pdf"
+dest = OUT / os.environ.get("FIG_OUT", "figure_heldout_horizons.pdf")
 fig.savefig(dest, dpi=300, bbox_inches="tight", pad_inches=0.04)
 print("wrote", dest)
