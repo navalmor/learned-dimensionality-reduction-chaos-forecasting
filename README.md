@@ -112,8 +112,8 @@ is generated, and they must agree.
 
 ## Why the results package is still called `final_thesis_package_v001`
 
-Because renaming it would be a lie about provenance. The directory name
-appears inside the SHA-256 manifests under
+Because renaming it would make the recorded provenance inaccurate. The
+directory name appears inside the SHA-256 manifests under
 `final_thesis_package_v001/manifests/`, whose purpose is to bind each recorded
 result to a path and a checksum. Renaming the directory would invalidate every
 one of those records in exchange for a tidier name. The package is the same
